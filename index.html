@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototipo Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">JDM INNOVATION AND FASHION 👕​​ </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar productos...">
+            <button onclick="alert('Simulando búsqueda...')">Buscar</button>
+        </div>
+
+        <button id="boton-carrito" class="carrito-btn">
+            <i class="fas fa-shopping-cart"></i> Carrito (<span id="contador-carrito">0</span>)
+        </button>
+    </header>
+
+    <main id="productos-contenedor">
+        <div class="producto" data-id="1" data-nombre="PANTALON CARGO GRIS CLARO" data-precio="250.000">
+            <img src="pantalon gris claro.jpg" alt="PANTALON CARGO GRIS CLARO" class="producto-img">
+            <h3 class="producto-nombre">PANTALON CARGO GRIS CLARO</h3>
+            <p class="producto-precio">$259.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="2" data-nombre="PANTALON CARGO GRIS OSCURO" data-precio="179.000">
+            <img src="pantalon gris negro .jpg" alt="PANTALON CARGO GRIS OSCURO" class="producto-img">
+            <h3 class="producto-nombre">PANTALON CARGO GRIS OSCURO</h3>
+            <p class="producto-precio">$179.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="3" data-nombre="CHAQUETA COLUMBIA CON NEGRO CON BLANCO" data-precio="146.000">
+            <img src="chaqueta blanco con negro columbia.jpg" alt="CHAQUETA COLUMBIA CON NEGRO CON BLANCO" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA COLUMBIA CON NEGRO CON BLANCO</h3>
+            <p class="producto-precio">$146.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="4" data-nombre="CHAQUETA DE CUERO CAFE" data-precio="358.000">
+            <img src="chaqueta de cuero cafe.jpg" alt="CHAQUETA DE CUERO CAFE" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA DE CUERO CAFE</h3>
+            <p class="producto-precio">$358.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="5" data-nombre="CHAQUETA DE CUERO NEGRA" data-precio="358.000">
+            <img src="chaqueta de cuero negro .jpg" alt="CHAQUETA DE CUERO NEGRA" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA DE CUERO NEGRA</h3>
+            <p class="producto-precio">$358.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="6" data-nombre="CHAQUETA DE GRIS" data-precio="120.000">
+            <img src="chaqueta gris.jpg" alt="CHAQUETA DE GRIS" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA DE GRIS</h3>
+            <p class="producto-precio">$120.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="7" data-nombre="CHAQUETA IMPERMEBLE NEGRA " data-precio="125.000">
+            <img src="chaqueta impermeable negra.jpg" alt="CHAQUETA IMPERMEBLE NEGRA " class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA IMPERMEBLE NEGRA </h3>
+            <p class="producto-precio">$125.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="8" data-nombre="CHAQUETA MORADA NORTFACE" data-precio="579.000">
+            <img src="chaqueta morada nort.jpg" alt="CHAQUETA MORADA NORTFACE" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA MORADA NORTFACE</h3>
+            <p class="producto-precio">$579.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="9" data-nombre="CHAQUETA AZUL CLARO" data-precio="120.000">
+            <img src="chaqueta mujer azul claro .jpg" alt="CHAQUETA AZUL CLARO" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA AZUL CLARO</h3>
+            <p class="producto-precio">$120.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="10" data-nombre="CHAQUETA NEGRA" data-precio="120.000">
+            <img src="chaqueta negra .jpg" alt="CHAQUETA NEGRA" class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA NEGRA</h3>
+            <p class="producto-precio">$120.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto" data-id="11" data-nombre="CHAQUETA ROJA " data-precio="120.000">
+            <img src="chaqueta roja .jpg" alt="CHAQUETA ROJA " class="producto-img">
+            <h3 class="producto-nombre">CHAQUETA ROJA </h3>
+            <p class="producto-precio">$120.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+    
+        <div class="producto" data-id="12" data-nombre="ABRIGO ROSA" data-precio="110.000">
+            <img src="saco rosa.jpg" alt="ABRIGO ROSA" class="producto-img">
+            <h3 class="producto-nombre">ABRIGO ROSA</h3>
+            <p class="producto-precio">$110.000</p>
+            <button class="agregar-carrito-btn">Agregar al Carrito</button>
+        </div>
+
+        </main>
+
+    <div id="carrito-modal" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal">&times;</span>
+            <h2>🛍️ Tu Carrito de Compras</h2>
+            <div id="items-carrito">
+                <p>Tu carrito está vacío.</p>
+            </div>
+            <p>Total: $<span id="total-carrito">0.00</span></p>
+            <button class="pagar-btn">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script> </body>
+</html>
